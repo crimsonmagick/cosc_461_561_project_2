@@ -1,0 +1,3 @@
+[submodule "angha_bench"]
+	path = angha_bench
+	url = ../../brenocfg/AnghaBench
