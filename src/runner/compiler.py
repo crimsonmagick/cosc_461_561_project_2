@@ -60,7 +60,7 @@ class GnuCompilerCollection(Compiler):
             opt_literal = "-O3"
         else:
             raise RuntimeError("Unsupported OptimizationLevel, optimizationLevel=" + optimization_level.name)
-        return ["gcc", "-c", file_path, "-o", out_path, opt_literal, "-fno-builtin"]
+        return ["gcc", "-std=gnu17", "-Wno-error=incompatible-pointer-types", "-c", file_path, "-o", out_path, opt_literal, "-fno-builtin"]
 
 
 class Msvc(Compiler):
@@ -77,7 +77,7 @@ class Msvc(Compiler):
             opt_literal = "/O2"
         else:
             raise RuntimeError("Unsupported OptimizationLevel, optimizationLevel=" + optimization_level.name)
-        return ["cl", "/c", file_path, f"/Fo:{out_path}", opt_literal, "/Oi-", "/Ob0"]
+        return ["cl", "/std:c17", "/c", file_path, f"/Fo:{out_path}", opt_literal, "/Oi-", "/Ob0"]
 
 
 class Clang(Compiler):
@@ -91,7 +91,7 @@ class Clang(Compiler):
         elif optimization_level is OptimizationLevel.SIZE:
             opt_literal = "-Os"
         elif optimization_level is OptimizationLevel.MAX:
-            opt_literal = "-Oz"
+            opt_literal = "-O"
         else:
             raise RuntimeError("Unsupported OptimizationLevel, optimizationLevel=" + optimization_level.name)
-        return ["clang", "-c", file_path, "-o", out_path, opt_literal, "-fno-builtin"]
+        return ["clang",  "-std=gnu17", "-Wno-error=incompatible-pointer-types","-c", file_path, "-o", out_path, opt_literal, "-fno-builtin"]
