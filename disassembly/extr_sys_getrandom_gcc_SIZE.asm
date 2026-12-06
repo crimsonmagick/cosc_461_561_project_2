@@ -1,7 +1,0 @@
-
-<.text>:
-	mov    eax,DWORD PTR [rsi+0x8]
-	mov    edx,DWORD PTR [rsi+0x4]
-	mov    ecx,DWORD PTR [rsi]
-	mov    esi,eax
-	jmp    

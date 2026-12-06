@@ -1,9 +1,0 @@
-
-<.text>:
-	push   rbx
-	mov    rbx,rdi
-	add    rdi,0x4
-	call   
-	mov    rdi,rbx
-	pop    rbx
-	jmp    
