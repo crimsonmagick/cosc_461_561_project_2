@@ -1,0 +1,14 @@
+
+<.text.startup>:
+	sub    rsp,0x8
+	mov    edi,DWORD PTR [rip+0x0]        # 
+	call   
+	mov    edi,0x1
+	call   
+	xor    edi,edi
+	call   
+	xor    eax,eax
+	call   
+	xor    eax,eax
+	add    rsp,0x8
+	ret

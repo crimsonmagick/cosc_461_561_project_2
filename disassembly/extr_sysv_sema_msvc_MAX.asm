@@ -1,0 +1,54 @@
+
+<.text$mn>:
+	rex push rbx
+	sub    rsp,0x20
+	xor    ecx,ecx
+	cmp    DWORD PTR [rip+0x0],ecx        # 
+	sete   cl
+	call   
+	mov    rdx,QWORD PTR [rip+0x0]        # 
+	cmp    QWORD PTR [rip+0x0],rdx        # 
+	jl     
+	mov    rcx,QWORD PTR [rip+0x0]        # 
+	cmp    rcx,QWORD PTR [rip+0x0]        # 
+	jb     
+	mov    ecx,DWORD PTR [rip+0x0]        # 
+	lea    rdx,[rip+0x0]        # 
+	call   
+	mov    rdx,QWORD PTR [rip+0x0]        # 
+	mov    rcx,QWORD PTR [rip+0x0]        # 
+	mov    rax,QWORD PTR [rip+0x0]        # 
+	lea    rbx,[rax+rcx*4]
+	mov    rcx,rdx
+	call   
+	mov    DWORD PTR [rbx],eax
+	inc    QWORD PTR [rip+0x0]        # 
+	mov    QWORD PTR [rip+0x0],0x0        # 
+	mov    r8,QWORD PTR [rip+0x0]        # 
+	cmp    r8,QWORD PTR [rip+0x0]        # 
+	jl     
+	mov    ecx,DWORD PTR [rip+0x0]        # 
+	lea    rdx,[rip+0x0]        # 
+	call   
+	mov    r8,QWORD PTR [rip+0x0]        # 
+	mov    rdx,QWORD PTR [rip+0x0]        # 
+	mov    rbx,r8
+	mov    rcx,QWORD PTR [rip+0x0]        # 
+	inc    r8
+	mov    QWORD PTR [rip+0x0],r8        # 
+	mov    r8d,0x1
+	shl    rbx,0x4
+	add    rbx,QWORD PTR [rip+0x0]        # 
+	mov    edx,DWORD PTR [rcx+rdx*4-0x4]
+	mov    DWORD PTR [rbx+0x8],edx
+	mov    rcx,QWORD PTR [rip+0x0]        # 
+	mov    QWORD PTR [rbx],rcx
+	inc    QWORD PTR [rip+0x0]        # 
+	mov    rdx,QWORD PTR [rbx]
+	mov    ecx,DWORD PTR [rbx+0x8]
+	call   
+	mov    rax,rbx
+	add    rsp,0x20
+	pop    rbx
+	ret
+	...

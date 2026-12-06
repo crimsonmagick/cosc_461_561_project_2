@@ -1,0 +1,22 @@
+
+<.text>:
+	push   rbx
+	mov    rbx,rdi
+	call   
+	cmp    rax,QWORD PTR [rip+0x0]        # 
+	jne    
+	mov    eax,DWORD PTR [rip+0x0]        # 
+	jmp    
+	mov    eax,DWORD PTR [rip+0x0]        # 
+	mov    rdi,rbx
+	mov    DWORD PTR [rbx+0xc],eax
+	call   
+	test   rax,rax
+	mov    eax,DWORD PTR [rip+0x0]        # 
+	cmove  eax,DWORD PTR [rip+0x0]        # 
+	mov    DWORD PTR [rbx+0x8],eax
+	xor    eax,eax
+	mov    QWORD PTR [rbx],rax
+	mov    eax,DWORD PTR [rip+0x0]        # 
+	pop    rbx
+	ret

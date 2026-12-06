@@ -1,0 +1,32 @@
+
+<.text>:
+	push   rbp
+	mov    rbp,rdi
+	mov    esi,0x28
+	push   rbx
+	push   rcx
+	mov    edi,DWORD PTR [rdi+0x4]
+	mov    edx,DWORD PTR [rip+0x0]        # 
+	call   
+	test   rax,rax
+	jne    
+	mov    eax,DWORD PTR [rip+0x0]        # 
+	neg    eax
+	jmp    
+	mov    rsi,rbp
+	lea    rdi,[rax+0x20]
+	mov    rbx,rax
+	call   
+	mov    rdi,QWORD PTR [rip+0x0]        # 
+	mov    QWORD PTR [rbx+0x18],rdi
+	call   
+	mov    rdi,QWORD PTR [rip+0x0]        # 
+	mov    QWORD PTR [rbx+0x10],rax
+	mov    QWORD PTR [rbx+0x8],rdi
+	call   
+	mov    QWORD PTR [rbx],rax
+	xor    eax,eax
+	pop    rdx
+	pop    rbx
+	pop    rbp
+	ret

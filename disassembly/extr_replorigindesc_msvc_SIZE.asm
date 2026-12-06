@@ -1,0 +1,12 @@
+
+<.text$mn>:
+	sub    ecx,0x80
+	je     
+	cmp    ecx,0x1
+	je     
+	xor    eax,eax
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret

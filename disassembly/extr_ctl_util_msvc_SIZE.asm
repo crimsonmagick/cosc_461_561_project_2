@@ -1,0 +1,14 @@
+
+<.text$mn>:
+	rex push rbx
+	sub    rsp,0x20
+	mov    ebx,ecx
+	mov    ecx,0x4
+	call   
+	test   rax,rax
+	je     
+	mov    DWORD PTR [rax],ebx
+	add    rsp,0x20
+	pop    rbx
+	ret
+	...

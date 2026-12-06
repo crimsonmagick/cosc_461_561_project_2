@@ -1,0 +1,28 @@
+
+<.text>:
+	lea    rax,[rip+0x0]        # 
+	cmp    rdi,rax
+	je     
+	push   rbx
+	mov    rbx,rdi
+	cmp    QWORD PTR [rdi],0x0
+	je     
+	mov    rax,QWORD PTR [rdi+0x10]
+	test   rax,rax
+	je     
+	cmp    QWORD PTR [rdi+0x20],0x0
+	je     
+	mov    rax,QWORD PTR [rax+0x18]
+	test   rax,rax
+	je     
+	call   rax
+	mov    rdi,QWORD PTR [rbx+0x10]
+	call   
+	mov    rdi,QWORD PTR [rbx+0x8]
+	call   
+	mov    rdi,QWORD PTR [rbx]
+	call   
+	mov    rdi,rbx
+	pop    rbx
+	jmp    
+	ret

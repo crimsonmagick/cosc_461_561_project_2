@@ -1,0 +1,79 @@
+
+<.text>:
+	push   rbp
+	push   r14
+	push   rbx
+	sub    rsp,0x20
+	mov    r14,rsi
+	mov    rbx,rdi
+	mov    rax,QWORD PTR fs:0x28
+	mov    QWORD PTR [rsp+0x18],rax
+	mov    ebp,DWORD PTR [rsi+0x4]
+	mov    esi,DWORD PTR [rip+0x0]        # 
+	lea    rdi,[rsp+0x4]
+	call   
+	lea    rcx,[rsp+0x8]
+	mov    rdi,rbx
+	mov    esi,ebp
+	mov    edx,eax
+	call   
+	mov    ebp,eax
+	test   eax,eax
+	jne    
+	mov    rdx,QWORD PTR [rsp+0x8]
+	mov    eax,DWORD PTR [rip+0x0]        # 
+	or     eax,DWORD PTR [rip+0x0]        # 
+	test   DWORD PTR [rdx],eax
+	je     
+	mov    eax,DWORD PTR [r14]
+	lea    ecx,[rax-0x82]
+	cmp    ecx,0x2
+	jb     
+	cmp    eax,0x80
+	je     
+	cmp    eax,0x81
+	jne    
+	mov    rdi,rbx
+	mov    rsi,r14
+	call   
+	jmp    
+	mov    rdi,rdx
+	mov    rsi,rbx
+	call   
+	mov    ebp,DWORD PTR [rip+0x0]        # 
+	jmp    
+	mov    rdi,rbx
+	mov    rsi,r14
+	call   
+	jmp    
+	mov    rdi,rbx
+	mov    rsi,r14
+	call   
+	mov    ebp,eax
+	mov    rdi,QWORD PTR [rsp+0x8]
+	mov    rsi,rbx
+	call   
+	mov    rax,QWORD PTR fs:0x28
+	cmp    rax,QWORD PTR [rsp+0x18]
+	jne    
+	mov    eax,ebp
+	add    rsp,0x20
+	pop    rbx
+	pop    r14
+	pop    rbp
+	ret
+	mov    rdi,rdx
+	mov    rsi,rbx
+	call   
+	mov    rdi,QWORD PTR [r14]
+	lea    r14,[rsp+0x10]
+	mov    QWORD PTR [r14],rdi
+	mov    edx,DWORD PTR [rip+0x0]        # 
+	mov    rsi,rdi
+	call   
+	mov    rdi,rbx
+	mov    rsi,r14
+	call   
+	mov    ebp,eax
+	jmp    
+	call   

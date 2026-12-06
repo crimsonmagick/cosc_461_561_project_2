@@ -1,0 +1,19 @@
+
+<.text>:
+	push   rbp
+	mov    rbp,rsp
+	sub    rsp,0x10
+	mov    QWORD PTR [rbp-0x8],rdi
+	lea    rdx,[rip+0x0]        # 
+	mov    rax,QWORD PTR [rbp-0x8]
+	mov    rsi,rdx
+	mov    rdi,rax
+	call   
+	mov    rdx,QWORD PTR [rbp-0x8]
+	add    rax,rdx
+	movzx  eax,BYTE PTR [rax]
+	test   al,al
+	sete   al
+	movzx  eax,al
+	leave
+	ret

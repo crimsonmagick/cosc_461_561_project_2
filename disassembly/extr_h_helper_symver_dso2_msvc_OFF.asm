@@ -1,0 +1,5 @@
+
+<.text$mn>:
+	mov    eax,0x3
+	ret
+	...

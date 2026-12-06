@@ -1,0 +1,43 @@
+
+<.text$mn>:
+	mov    QWORD PTR [rsp+0x8],rbx
+	push   rdi
+	sub    rsp,0x30
+	mov    r8d,DWORD PTR [rip+0x0]        # 
+	mov    rdi,rdx
+	lea    rdx,[rip+0x0]        # 
+	movaps XMMWORD PTR [rsp+0x20],xmm6
+	mov    r9d,0x1
+	call   
+	test   rax,rax
+	jne    
+	mov    rax,QWORD PTR [rip+0x0]        # 
+	mov    rbx,QWORD PTR [rax]
+	test   rbx,rbx
+	jne    
+	mov    ecx,DWORD PTR [rip+0x0]        # 
+	lea    rdx,[rip+0x0]        # 
+	jmp    
+	mov    rcx,QWORD PTR [rdi]
+	call   
+	movaps xmm6,xmm0
+	call   
+	test   rax,rax
+	je     
+	lea    rdx,[rip+0x0]        # 
+	mov    ecx,DWORD PTR [rip+0x0]        # 
+	jmp    
+	xorps  xmm0,xmm0
+	comiss xmm0,xmm6
+	jbe    
+	lea    rdx,[rip+0x0]        # 
+	jmp    
+	movss  DWORD PTR [rbx],xmm6
+	xor    edx,edx
+	mov    ecx,DWORD PTR [rip+0x0]        # 
+	call   
+	mov    rbx,QWORD PTR [rsp+0x40]
+	movaps xmm6,XMMWORD PTR [rsp+0x20]
+	add    rsp,0x30
+	pop    rdi
+	ret

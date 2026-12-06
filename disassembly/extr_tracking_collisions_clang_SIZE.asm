@@ -1,0 +1,16 @@
+
+<.text>:
+	push   rax
+	mov    edi,DWORD PTR [rip+0x0]        # 
+	call   
+	lea    rdi,[rip+0x0]        # 
+	mov    esi,eax
+	call   
+	mov    edi,DWORD PTR [rip+0x0]        # 
+	call   
+	lea    rdi,[rip+0x0]        # 
+	mov    esi,eax
+	call   
+	xor    eax,eax
+	pop    rcx
+	ret

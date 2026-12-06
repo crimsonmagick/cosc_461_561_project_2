@@ -1,0 +1,10 @@
+
+<.text>:
+	xor    ecx,ecx
+	cmp    edi,0x81
+	lea    rax,[rip+0x0]        # 
+	cmove  rcx,rax
+	cmp    edi,0x80
+	lea    rax,[rip+0x0]        # 
+	cmovne rax,rcx
+	ret

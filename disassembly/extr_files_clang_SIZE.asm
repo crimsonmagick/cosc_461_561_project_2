@@ -1,0 +1,20 @@
+
+<.text>:
+	push   r15
+	push   r14
+	push   rbx
+	mov    rbx,rdi
+	test   rsi,rsi
+	je     
+	mov    r14,rsi
+	xor    r15d,r15d
+	mov    rdi,QWORD PTR [rbx+r15*8]
+	call   
+	inc    r15
+	cmp    r14,r15
+	jne    
+	mov    rdi,rbx
+	pop    rbx
+	pop    r14
+	pop    r15
+	jmp    

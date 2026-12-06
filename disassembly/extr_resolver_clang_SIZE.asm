@@ -1,0 +1,4 @@
+
+<.text>:
+	mov    eax,0xffffffff
+	ret

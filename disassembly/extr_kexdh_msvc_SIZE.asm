@@ -1,0 +1,134 @@
+
+<.text$mn>:
+	rex push rbx
+	push   rbp
+	push   rsi
+	push   rdi
+	push   r12
+	push   r14
+	push   r15
+	sub    rsp,0x20
+	mov    r14,QWORD PTR [rsp+0xc8]
+	mov    r12,r9
+	mov    r15,r8
+	mov    rsi,rdx
+	mov    ebp,ecx
+	mov    rbx,QWORD PTR [r14]
+	call   
+	cmp    rbx,rax
+	jae    
+	mov    eax,DWORD PTR [rip+0x0]        # 
+	jmp    
+	call   
+	mov    rdi,rax
+	test   rax,rax
+	jne    
+	mov    eax,DWORD PTR [rip+0x0]        # 
+	jmp    
+	mov    rdx,rsi
+	mov    rcx,rdi
+	call   
+	mov    ebx,eax
+	test   eax,eax
+	jne    
+	mov    rdx,r15
+	mov    rcx,rdi
+	call   
+	mov    ebx,eax
+	test   eax,eax
+	jne    
+	mov    rsi,QWORD PTR [rsp+0x80]
+	mov    rcx,rdi
+	lea    rdx,[rsi+0x1]
+	call   
+	mov    ebx,eax
+	test   eax,eax
+	jne    
+	mov    edx,DWORD PTR [rip+0x0]        # 
+	mov    rcx,rdi
+	call   
+	mov    ebx,eax
+	test   eax,eax
+	jne    
+	mov    r8,rsi
+	mov    rdx,r12
+	mov    rcx,rdi
+	call   
+	mov    ebx,eax
+	test   eax,eax
+	jne    
+	mov    rsi,QWORD PTR [rsp+0x90]
+	mov    rcx,rdi
+	lea    rdx,[rsi+0x1]
+	call   
+	mov    ebx,eax
+	test   eax,eax
+	jne    
+	mov    edx,DWORD PTR [rip+0x0]        # 
+	mov    rcx,rdi
+	call   
+	mov    ebx,eax
+	test   eax,eax
+	jne    
+	mov    rdx,QWORD PTR [rsp+0x88]
+	mov    r8,rsi
+	mov    rcx,rdi
+	call   
+	mov    ebx,eax
+	test   eax,eax
+	jne    
+	mov    r8,QWORD PTR [rsp+0xa0]
+	mov    rcx,rdi
+	mov    rdx,QWORD PTR [rsp+0x98]
+	call   
+	mov    ebx,eax
+	test   eax,eax
+	jne    
+	mov    rdx,QWORD PTR [rsp+0xa8]
+	mov    rcx,rdi
+	call   
+	mov    ebx,eax
+	test   eax,eax
+	jne    
+	mov    rdx,QWORD PTR [rsp+0xb0]
+	mov    rcx,rdi
+	call   
+	mov    ebx,eax
+	test   eax,eax
+	jne    
+	mov    rdx,QWORD PTR [rsp+0xb8]
+	mov    rcx,rdi
+	call   
+	mov    ebx,eax
+	test   eax,eax
+	jne    
+	mov    r9,QWORD PTR [r14]
+	mov    rdx,rdi
+	mov    r8,QWORD PTR [rsp+0xc0]
+	mov    ecx,ebp
+	call   
+	mov    rcx,rdi
+	test   rax,rax
+	je     
+	call   
+	mov    eax,DWORD PTR [rip+0x0]        # 
+	jmp    
+	call   
+	mov    ecx,ebp
+	call   
+	mov    QWORD PTR [r14],rax
+	xor    eax,eax
+	jmp    
+	mov    rcx,rdi
+	call   
+	mov    eax,ebx
+	add    rsp,0x20
+	pop    r15
+	pop    r14
+	pop    r12
+	pop    rdi
+	pop    rsi
+	pop    rbp
+	pop    rbx
+	ret
+	...

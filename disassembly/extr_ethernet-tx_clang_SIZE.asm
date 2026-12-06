@@ -1,0 +1,17 @@
+
+<.text>:
+	push   r14
+	push   rbx
+	push   rax
+	mov    rbx,QWORD PTR [rdi]
+	xor    r14d,r14d
+	mov    rdi,QWORD PTR [rbx]
+	add    rdi,r14
+	call   
+	add    r14,0x4
+	cmp    r14,0x40
+	jne    
+	add    rsp,0x8
+	pop    rbx
+	pop    r14
+	ret

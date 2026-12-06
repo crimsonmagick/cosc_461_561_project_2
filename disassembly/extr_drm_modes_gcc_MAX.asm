@@ -1,0 +1,10 @@
+
+<.text>:
+	sub    rsp,0x8
+	push   0x28
+	push   0x80
+	push   0x50
+	push   0x258
+	call   
+	add    rsp,0x28
+	ret

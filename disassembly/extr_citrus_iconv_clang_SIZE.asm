@@ -1,0 +1,15 @@
+
+<.text>:
+	test   rdi,rdi
+	je     
+	push   rbx
+	mov    rbx,rdi
+	mov    rax,QWORD PTR [rdi]
+	mov    rax,QWORD PTR [rax]
+	call   QWORD PTR [rax]
+	mov    rdi,QWORD PTR [rbx]
+	call   
+	mov    rdi,rbx
+	pop    rbx
+	jmp    
+	ret

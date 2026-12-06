@@ -1,4 +1,4 @@
-# Semantic Proximity of  Disassembly Artifact Embeddings
+# Semantic Proximity of Disassembly Artifact Embeddings
 
 ## Project Description
 

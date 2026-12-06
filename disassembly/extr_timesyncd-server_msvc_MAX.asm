@@ -1,0 +1,31 @@
+
+<.text$mn>:
+	rex push rbx
+	sub    rsp,0x20
+	mov    rbx,rcx
+	test   rcx,rcx
+	jne    
+	xor    eax,eax
+	add    rsp,0x20
+	pop    rbx
+	ret
+	mov    rdx,QWORD PTR [rcx]
+	test   rdx,rdx
+	je     
+	mov    edx,DWORD PTR [rdx+0x8]
+	mov    r8,rbx
+	mov    ecx,DWORD PTR [rip+0x0]        # 
+	call   
+	mov    rax,QWORD PTR [rbx]
+	mov    rcx,QWORD PTR [rax]
+	test   rcx,rcx
+	je     
+	cmp    QWORD PTR [rcx],rbx
+	jne    
+	xor    edx,edx
+	call   
+	mov    rcx,rbx
+	add    rsp,0x20
+	pop    rbx
+	jmp    
+	...

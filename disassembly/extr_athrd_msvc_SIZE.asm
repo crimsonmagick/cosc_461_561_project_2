@@ -1,0 +1,65 @@
+
+<.text$mn>:
+	mov    QWORD PTR [rsp+0x8],rbx
+	push   rdi
+	sub    rsp,0x20
+	test   DWORD PTR [rip+0x0],r8d        # 
+	mov    edi,r8d
+	mov    ebx,edx
+	je     
+	mov    eax,0x9b4
+	cmp    edx,eax
+	je     
+	jl     
+	lea    ecx,[rbx-0x9d0]
+	mov    eax,0x66666667
+	imul   ecx
+	sar    edx,0x3
+	mov    eax,edx
+	shr    eax,0x1f
+	add    eax,0xf
+	jmp    
+	test   DWORD PTR [rip+0x0],edi        # 
+	je     
+	mov    ecx,ebx
+	call   
+	test   rax,rax
+	je     
+	mov    edx,edi
+	mov    ecx,ebx
+	call   
+	jmp    
+	test   DWORD PTR [rip+0x0],edi        # 
+	je     
+	cmp    ebx,0x1388
+	jle    
+	lea    ecx,[rbx-0x1388]
+	mov    eax,0x66666667
+	imul   ecx
+	sar    edx,1
+	mov    eax,edx
+	shr    eax,0x1f
+	add    eax,edx
+	mov    rbx,QWORD PTR [rsp+0x30]
+	add    rsp,0x20
+	pop    rdi
+	ret
+	mov    eax,0x9b4
+	cmp    ebx,eax
+	jne    
+	mov    eax,0xe
+	jmp    
+	jge    
+	lea    ecx,[rdx-0x967]
+	jmp    
+	cmp    ebx,0x1388
+	jge    
+	mov    ecx,ebx
+	call   
+	test   rax,rax
+	jne    
+	cmp    ebx,0x1324
+	jle    
+	lea    ecx,[rbx-0xfa0]
+	jmp    
+	...

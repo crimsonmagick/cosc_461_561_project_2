@@ -1,0 +1,7 @@
+
+<.text>:
+	xor    eax,eax
+	mov    QWORD PTR [rip+0x0],rax        # 
+	mov    QWORD PTR [rip+0x0],rax        # 
+	mov    QWORD PTR [rip+0x0],rax        # 
+	ret

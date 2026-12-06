@@ -1,0 +1,65 @@
+
+<.text>:
+	push   rbx
+	mov    esi,DWORD PTR [rdi]
+	mov    rbx,rdi
+	xor    eax,eax
+	lea    rdi,[rip+0x0]        # 
+	call   
+	lea    rdi,[rip+0x0]        # 
+	xor    eax,eax
+	call   
+	mov    eax,DWORD PTR [rbx+0x4]
+	test   DWORD PTR [rip+0x0],eax        # 
+	je     
+	lea    rdi,[rip+0x0]        # 
+	xor    eax,eax
+	call   
+	mov    eax,DWORD PTR [rbx+0x4]
+	test   DWORD PTR [rip+0x0],eax        # 
+	je     
+	lea    rdi,[rip+0x0]        # 
+	xor    eax,eax
+	call   
+	mov    eax,DWORD PTR [rbx+0x4]
+	test   DWORD PTR [rip+0x0],eax        # 
+	je     
+	lea    rdi,[rip+0x0]        # 
+	xor    eax,eax
+	call   
+	mov    eax,DWORD PTR [rbx+0x4]
+	test   DWORD PTR [rip+0x0],eax        # 
+	je     
+	lea    rdi,[rip+0x0]        # 
+	xor    eax,eax
+	call   
+	mov    eax,DWORD PTR [rbx+0x4]
+	test   DWORD PTR [rip+0x0],eax        # 
+	je     
+	lea    rdi,[rip+0x0]        # 
+	xor    eax,eax
+	call   
+	lea    rdi,[rip+0x0]        # 
+	xor    eax,eax
+	call   
+	mov    eax,DWORD PTR [rbx+0x4]
+	test   DWORD PTR [rip+0x0],eax        # 
+	je     
+	mov    esi,DWORD PTR [rbx+0x8]
+	lea    rdi,[rip+0x0]        # 
+	xor    eax,eax
+	call   
+	mov    eax,DWORD PTR [rbx+0x4]
+	test   DWORD PTR [rip+0x0],eax        # 
+	je     
+	mov    esi,DWORD PTR [rbx+0xc]
+	lea    rdi,[rip+0x0]        # 
+	xor    eax,eax
+	call   
+	mov    esi,DWORD PTR [rbx+0x10]
+	lea    rdi,[rip+0x0]        # 
+	xor    eax,eax
+	pop    rbx
+	jmp    
+	pop    rbx
+	ret

@@ -1,0 +1,15 @@
+
+<.text>:
+	push   rax
+	movss  DWORD PTR [rsp+0x4],xmm0
+	call   
+	movss  xmm0,DWORD PTR [rsp+0x4]
+	cvttss2si eax,xmm0
+	test   eax,eax
+	je     
+	cvtss2sd xmm0,xmm0
+	mov    edi,0x1
+	pop    rax
+	jmp    
+	pop    rax
+	ret

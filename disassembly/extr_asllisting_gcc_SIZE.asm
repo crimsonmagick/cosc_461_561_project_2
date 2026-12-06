@@ -1,0 +1,30 @@
+
+<.text>:
+	push   rcx
+	cmp    QWORD PTR [rip+0x0],0x0        # 
+	je     
+	mov    edi,DWORD PTR [rip+0x0]        # 
+	call   
+	cmp    QWORD PTR [rip+0x0],0x0        # 
+	je     
+	mov    edi,DWORD PTR [rip+0x0]        # 
+	call   
+	cmp    QWORD PTR [rip+0x0],0x0        # 
+	je     
+	mov    edi,DWORD PTR [rip+0x0]        # 
+	call   
+	cmp    QWORD PTR [rip+0x0],0x0        # 
+	je     
+	mov    edi,DWORD PTR [rip+0x0]        # 
+	call   
+	cmp    QWORD PTR [rip+0x0],0x0        # 
+	je     
+	mov    edi,DWORD PTR [rip+0x0]        # 
+	call   
+	cmp    QWORD PTR [rip+0x0],0x0        # 
+	je     
+	mov    edi,DWORD PTR [rip+0x0]        # 
+	pop    rdx
+	jmp    
+	pop    rax
+	ret

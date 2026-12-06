@@ -1,0 +1,10 @@
+
+<.text>:
+	mov    eax,DWORD PTR [rsi]
+	cmp    eax,0x80
+	je     
+	cmp    eax,0x81
+	jne    
+	lea    rdi,[rip+0x0]        # 
+	jmp    
+	ret

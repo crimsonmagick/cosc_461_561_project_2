@@ -35,7 +35,7 @@ def pre_process(src_dir):
     for p in source_paths:
         original = p.read_text()
         if "__attribute__" in original:
-            continue # skip, can't be compiled by MSVC
+            continue  # skip, can't be compiled by MSVC
         lines = original.splitlines(keepends=True)
         if lines[:n_drop] != header:
             new = "".join(header + lines[n_drop:])
@@ -48,14 +48,14 @@ def pre_process(src_dir):
         for compiler, optimization_level in product(compilers, optimization_levels):
             try:
                 object_file = compiler.compile(processed_path,
-                                               objects_dir,optimization_level)
+                                               objects_dir, optimization_level)
+                disassembly = disassemble(object_file, strip=True)
             except RuntimeError:
                 logger.error(
-                    f"Failed to compile source file with path={processed_path} and compiler={compiler.compiler_type().name}. Moving to next source file.",
-                   )
+                    f"Failed to compile and disassemble source file with path={processed_path} and compiler={compiler.compiler_type().name}. Moving to next source file.",
+                )
                 break
 
-            disassembly = disassemble(object_file, strip=True)
             logger.debug(f"object_file={object_file}, disassembly={disassembly}")
             disassemblies.append(disassembly)
             disassembly_id = f"{object_file.stem}_{compiler.compiler_type().name.lower()}_{optimization_level.name}"
@@ -74,7 +74,14 @@ if __name__ == "__main__":
         type=Path,
         help="Directory containing the raw source data.",
     )
+    parser.add_argument(
+        "--gen-raw",
+        action="store",
+        default=False,
+        type=lambda s: s.lower() in ("true", "1", "yes"),
+        help="Generates raw training data"
+    )
     args = parser.parse_args()
-
-    pre_process(src_dir=args.src_dir)
+    if args.gen_raw:
+        pre_process(src_dir=args.src_dir)
     # TODO contrastive training

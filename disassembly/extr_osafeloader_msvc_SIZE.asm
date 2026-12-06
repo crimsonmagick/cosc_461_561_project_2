@@ -1,0 +1,34 @@
+
+<.text$mn>:
+	mov    QWORD PTR [rsp+0x8],rbx
+	push   rdi
+	sub    rsp,0x20
+	mov    rbx,rdx
+	mov    edi,ecx
+	cmp    ecx,0x1
+	jle    
+	mov    rcx,QWORD PTR [rbx+0x8]
+	lea    rdx,[rip+0x0]        # 
+	call   
+	test   eax,eax
+	jne    
+	mov    rdx,rbx
+	mov    ecx,edi
+	call   
+	jmp    
+	mov    rcx,QWORD PTR [rbx+0x8]
+	lea    rdx,[rip+0x0]        # 
+	call   
+	test   eax,eax
+	jne    
+	mov    rdx,rbx
+	mov    ecx,edi
+	call   
+	jmp    
+	call   
+	xor    eax,eax
+	mov    rbx,QWORD PTR [rsp+0x30]
+	add    rsp,0x20
+	pop    rdi
+	ret
+	...

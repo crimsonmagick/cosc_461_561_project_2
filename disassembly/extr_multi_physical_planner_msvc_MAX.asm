@@ -1,0 +1,14 @@
+
+<.text$mn>:
+	mov    rax,QWORD PTR [rcx]
+	mov    rcx,QWORD PTR [rax]
+	mov    rax,QWORD PTR [rdx]
+	mov    rdx,QWORD PTR [rax]
+	cmp    rcx,rdx
+	jge    
+	mov    eax,0xffffffff
+	ret
+	xor    eax,eax
+	cmp    rcx,rdx
+	setg   al
+	ret

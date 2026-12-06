@@ -1,0 +1,37 @@
+
+<.text$mn>:
+	rex push rbx
+	sub    rsp,0x20
+	mov    r8d,DWORD PTR [rip+0x0]        # 
+	lea    r9,[rip+0x0]        # 
+	mov    edx,DWORD PTR [rip+0x0]        # 
+	mov    rbx,rcx
+	call   
+	lea    rdx,[rsp+0x30]
+	mov    rcx,rbx
+	call   
+	cmp    rax,QWORD PTR [rip+0x0]        # 
+	je     
+	mov    eax,DWORD PTR [rip+0x0]        # 
+	jmp    
+	mov    rax,QWORD PTR [rsp+0x30]
+	lea    r8,[rip+0x0]        # 
+	mov    QWORD PTR [rax+0x18],0x0
+	mov    eax,DWORD PTR [rip+0x0]        # 
+	mov    rcx,QWORD PTR [rsp+0x30]
+	mov    DWORD PTR [rcx+0x14],eax
+	mov    rcx,QWORD PTR [rsp+0x30]
+	mov    eax,DWORD PTR [rip+0x0]        # 
+	mov    DWORD PTR [rcx+0x10],eax
+	mov    rax,QWORD PTR [rsp+0x30]
+	mov    QWORD PTR [rax+0x8],0x0
+	mov    rcx,QWORD PTR [rsp+0x30]
+	mov    eax,DWORD PTR [rip+0x0]        # 
+	mov    DWORD PTR [rcx],eax
+	mov    rcx,rbx
+	mov    edx,DWORD PTR [rip+0x0]        # 
+	call   
+	mov    eax,DWORD PTR [rip+0x0]        # 
+	add    rsp,0x20
+	pop    rbx
+	ret

@@ -1,0 +1,24 @@
+
+<.text>:
+	push   rbp
+	mov    rbp,rsp
+	sub    rsp,0x20
+	mov    QWORD PTR [rbp-0x18],rdi
+	cmp    QWORD PTR [rbp-0x18],0x0
+	je     
+	mov    rax,QWORD PTR [rbp-0x18]
+	mov    rdi,rax
+	call   
+	mov    DWORD PTR [rbp-0x4],eax
+	cmp    DWORD PTR [rbp-0x4],0x0
+	jne    
+	mov    rax,QWORD PTR [rbp-0x18]
+	mov    rdi,rax
+	call   
+	jmp    
+	mov    rax,QWORD PTR [rbp-0x18]
+	mov    rdi,rax
+	call   
+	nop
+	leave
+	ret

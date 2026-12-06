@@ -1,0 +1,12 @@
+
+<.text>:
+	push   rax
+	mov    rdi,QWORD PTR [rsi+0x8]
+	call   
+	lea    rsi,[rip+0x0]        # 
+	lea    rdx,[rip+0x0]        # 
+	mov    rdi,rax
+	call   
+	xor    eax,eax
+	pop    rcx
+	ret

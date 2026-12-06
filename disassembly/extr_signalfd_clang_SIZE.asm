@@ -1,0 +1,18 @@
+
+<.text>:
+	push   rbx
+	mov    rbx,rdi
+	call   
+	xor    edi,edi
+	test   eax,eax
+	sete   dil
+	call   
+	test   rax,rax
+	je     
+	pop    rbx
+	ret
+	mov    esi,DWORD PTR [rip+0x0]        # 
+	or     esi,DWORD PTR [rip+0x0]        # 
+	mov    rdi,rbx
+	pop    rbx
+	jmp    

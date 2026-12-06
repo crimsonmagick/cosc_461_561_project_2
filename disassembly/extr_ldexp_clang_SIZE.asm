@@ -1,0 +1,4 @@
+
+<.text>:
+	push   rax
+	call   

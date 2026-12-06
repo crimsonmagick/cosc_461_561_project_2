@@ -1,0 +1,19 @@
+
+<.text>:
+	push   rbx
+	mov    rbx,QWORD PTR [rdi]
+	test   rbx,rbx
+	je     
+	mov    rdi,QWORD PTR [rbx]
+	call   
+	mov    rax,QWORD PTR [rbx]
+	mov    rax,QWORD PTR [rax+0x8]
+	test   rax,rax
+	je     
+	lea    rdi,[rbx+0x8]
+	call   rax
+	mov    rdi,QWORD PTR [rbx]
+	pop    rbx
+	jmp    
+	pop    rbx
+	ret

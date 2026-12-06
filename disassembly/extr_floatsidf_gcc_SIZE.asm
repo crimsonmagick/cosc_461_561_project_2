@@ -1,0 +1,17 @@
+
+<.text>:
+	push   rbx
+	mov    ebx,edi
+	mov    edi,DWORD PTR [rip+0x0]        # 
+	call   
+	mov    ecx,DWORD PTR [rip+0x0]        # 
+	mov    edx,DWORD PTR [rip+0x0]        # 
+	mov    esi,ebx
+	mov    edi,DWORD PTR [rip+0x0]        # 
+	call   
+	mov    esi,DWORD PTR [rip+0x0]        # 
+	xor    edi,edi
+	call   
+	xor    eax,eax
+	pop    rbx
+	ret

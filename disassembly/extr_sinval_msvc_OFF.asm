@@ -1,0 +1,10 @@
+
+<.text$mn>:
+	sub    rsp,0x28
+	mov    DWORD PTR [rip+0x0],0x1        # 
+	mov    ecx,DWORD PTR [rip+0x0]        # 
+	call   
+	nop
+	add    rsp,0x28
+	ret
+	...

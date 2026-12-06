@@ -1,0 +1,77 @@
+
+<.text$mn>:
+	mov    QWORD PTR [rsp+0x10],rdx
+	mov    DWORD PTR [rsp+0x8],ecx
+	push   rbx
+	sub    rsp,0x30
+	mov    edx,DWORD PTR [rip+0x0]        # 
+	xor    ebx,ebx
+	mov    ecx,DWORD PTR [rip+0x0]        # 
+	call   
+	mov    ecx,DWORD PTR [rip+0x0]        # 
+	call   
+	mov    rax,QWORD PTR [rsp+0x48]
+	mov    rcx,QWORD PTR [rax]
+	mov    QWORD PTR [rip+0x0],rcx        # 
+	call   
+	lea    rdx,[rsp+0x48]
+	lea    rcx,[rsp+0x40]
+	call   
+	jmp    
+	test   eax,eax
+	je     
+	cmp    eax,0x48
+	je     
+	cmp    eax,0x56
+	je     
+	cmp    eax,0x68
+	je     
+	cmp    eax,0x76
+	je     
+	mov    ecx,DWORD PTR [rip+0x0]        # 
+	mov    edx,0x1
+	call   
+	jmp    
+	mov    ecx,DWORD PTR [rip+0x0]        # 
+	xor    edx,edx
+	call   
+	lea    rcx,[rip+0x0]        # 
+	call   
+	xor    ecx,ecx
+	call   
+	mov    rdx,QWORD PTR [rsp+0x48]
+	lea    r9,[rip+0x0]        # 
+	mov    ecx,DWORD PTR [rsp+0x40]
+	lea    r8,[rip+0x0]        # 
+	mov    QWORD PTR [rsp+0x20],rbx
+	call   
+	cmp    eax,DWORD PTR [rip+0x0]        # 
+	jne    
+	movsxd rax,DWORD PTR [rip+0x0]        # 
+	cmp    eax,DWORD PTR [rsp+0x40]
+	jge    
+	mov    rcx,rax
+	mov    rax,QWORD PTR [rsp+0x48]
+	mov    rbx,QWORD PTR [rax+rcx*8]
+	test   rbx,rbx
+	jne    
+	lea    rcx,[rip+0x0]        # 
+	call   
+	mov    ecx,eax
+	call   
+	mov    edx,DWORD PTR [rip+0x0]        # 
+	mov    rcx,rbx
+	call   
+	mov    DWORD PTR [rip+0x0],eax        # 
+	test   eax,eax
+	jne    
+	lea    rcx,[rip+0x0]        # 
+	call   
+	mov    ecx,eax
+	mov    rdx,rbx
+	call   
+	call   
+	xor    eax,eax
+	add    rsp,0x30
+	pop    rbx
+	ret

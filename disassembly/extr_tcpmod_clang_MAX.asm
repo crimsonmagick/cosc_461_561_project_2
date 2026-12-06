@@ -1,0 +1,8 @@
+
+<.text>:
+	push   rax
+	mov    rsi,QWORD PTR [rip+0x0]        # 
+	call   
+	mov    QWORD PTR [rip+0x0],0x0        # 
+	pop    rax
+	ret

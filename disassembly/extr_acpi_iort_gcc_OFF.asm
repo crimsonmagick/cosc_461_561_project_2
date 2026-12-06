@@ -1,0 +1,38 @@
+
+<.text>:
+	push   rbp
+	mov    rbp,rsp
+	sub    rsp,0x30
+	mov    DWORD PTR [rbp-0x14],edi
+	mov    DWORD PTR [rbp-0x18],esi
+	mov    QWORD PTR [rbp-0x20],rdx
+	mov    QWORD PTR [rbp-0x28],rcx
+	mov    rdx,QWORD PTR [rip+0x0]        # 
+	mov    rcx,QWORD PTR [rbp-0x28]
+	mov    esi,DWORD PTR [rbp-0x18]
+	mov    eax,DWORD PTR [rbp-0x14]
+	mov    edi,eax
+	call   
+	mov    QWORD PTR [rbp-0x8],rax
+	cmp    QWORD PTR [rbp-0x8],0x0
+	jne    
+	mov    eax,DWORD PTR [rip+0x0]        # 
+	jmp    
+	mov    rax,QWORD PTR [rbp-0x8]
+	mov    rdx,QWORD PTR [rax]
+	mov    rax,QWORD PTR [rip+0x0]        # 
+	cmp    rdx,rax
+	sete   al
+	movzx  eax,al
+	lea    rdx,[rip+0x0]        # 
+	mov    rsi,rdx
+	mov    edi,eax
+	call   
+	mov    rax,QWORD PTR [rbp-0x8]
+	mov    rax,QWORD PTR [rax+0x8]
+	mov    edx,DWORD PTR [rax]
+	mov    rax,QWORD PTR [rbp-0x20]
+	mov    DWORD PTR [rax],edx
+	mov    eax,0x0
+	leave
+	ret

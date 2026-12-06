@@ -1,0 +1,9 @@
+
+<.text>:
+	sub    rsp,0x8
+	call   
+	cmp    QWORD PTR [rax],0x0
+	setg   al
+	add    rsp,0x8
+	movzx  eax,al
+	ret

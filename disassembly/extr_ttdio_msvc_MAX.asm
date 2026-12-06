@@ -1,0 +1,19 @@
+
+<.text$mn>:
+	mov    QWORD PTR [rsp+0x8],rbx
+	push   rdi
+	sub    rsp,0x20
+	mov    rdi,rcx
+	xor    ebx,ebx
+	nop
+	movsxd rcx,DWORD PTR [rdi+rbx*4]
+	call   
+	inc    rbx
+	cmp    rbx,0xa
+	jne    
+	mov    rbx,QWORD PTR [rsp+0x30]
+	add    rsp,0x20
+	pop    rdi
+	ret
+	add    BYTE PTR [rax],al
+	...

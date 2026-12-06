@@ -1,0 +1,7 @@
+
+<.text$mn>:
+	mov    r8d,DWORD PTR [rip+0x0]        # 
+	lea    rdx,[rip+0x0]        # 
+	or     r8d,DWORD PTR [rip+0x0]        # 
+	jmp    
+	...

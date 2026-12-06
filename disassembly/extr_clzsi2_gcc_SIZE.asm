@@ -1,0 +1,40 @@
+
+<.text>:
+	xor    edx,edx
+	cmp    edi,0xffff
+	mov    ecx,0x10
+	setbe  dl
+	xor    eax,eax
+	shl    edx,0x4
+	sub    ecx,edx
+	sar    edi,cl
+	mov    ecx,0x8
+	test   edi,0xff00
+	sete   al
+	shl    eax,0x3
+	sub    ecx,eax
+	add    eax,edx
+	xor    edx,edx
+	sar    edi,cl
+	mov    ecx,0x4
+	test   dil,0xf0
+	sete   dl
+	xor    esi,esi
+	shl    edx,0x2
+	sub    ecx,edx
+	add    edx,eax
+	mov    eax,0x2
+	sar    edi,cl
+	mov    ecx,eax
+	test   edi,0xc
+	sete   sil
+	add    esi,esi
+	sub    ecx,esi
+	sar    edi,cl
+	xor    ecx,ecx
+	sub    eax,edi
+	and    edi,0x2
+	cmovne eax,ecx
+	add    edx,esi
+	add    eax,edx
+	ret

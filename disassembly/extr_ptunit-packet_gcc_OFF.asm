@@ -1,0 +1,9 @@
+
+<.text>:
+	push   rbp
+	mov    rbp,rsp
+	mov    QWORD PTR [rbp-0x8],rdi
+	mov    eax,DWORD PTR [rip+0x0]        # 
+	neg    eax
+	pop    rbp
+	ret

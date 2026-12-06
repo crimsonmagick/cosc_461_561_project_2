@@ -1,0 +1,10 @@
+
+<.text>:
+	push   rbx
+	mov    rbx,rdi
+	mov    edi,esi
+	call   
+	mov    rdi,rbx
+	mov    esi,eax
+	pop    rbx
+	jmp    

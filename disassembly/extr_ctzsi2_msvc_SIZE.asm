@@ -1,0 +1,46 @@
+
+<.text$mn>:
+	movzx  eax,cx
+	mov    r10d,ecx
+	neg    eax
+	sbb    r9d,r9d
+	not    r9d
+	and    r9d,0x10
+	mov    ecx,r9d
+	sar    r10d,cl
+	mov    eax,r10d
+	neg    al
+	sbb    r8d,r8d
+	not    r8d
+	and    r8d,0x8
+	mov    ecx,r8d
+	sar    r10d,cl
+	mov    eax,r10d
+	and    al,0xf
+	neg    al
+	sbb    edx,edx
+	not    edx
+	and    edx,0x4
+	mov    ecx,edx
+	sar    r10d,cl
+	mov    eax,r10d
+	and    al,0x3
+	neg    al
+	mov    eax,0x2
+	sbb    ecx,ecx
+	or     r9d,r8d
+	not    ecx
+	or     r9d,edx
+	and    ecx,eax
+	sar    r10d,cl
+	or     r9d,ecx
+	mov    ecx,r10d
+	shr    r10d,1
+	not    ecx
+	and    r10d,0x1
+	sub    eax,r10d
+	and    ecx,0x1
+	neg    ecx
+	and    eax,ecx
+	add    eax,r9d
+	ret

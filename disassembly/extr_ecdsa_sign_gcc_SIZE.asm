@@ -1,0 +1,14 @@
+
+<.text>:
+	mov    rax,QWORD PTR [r8]
+	mov    rax,QWORD PTR [rax]
+	test   rax,rax
+	je     
+	jmp    rax
+	push   rax
+	mov    esi,DWORD PTR [rip+0x0]        # 
+	mov    edi,DWORD PTR [rip+0x0]        # 
+	call   
+	xor    eax,eax
+	pop    rdx
+	ret

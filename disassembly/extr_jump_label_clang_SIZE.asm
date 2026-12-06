@@ -1,0 +1,11 @@
+
+<.text>:
+	mov    rax,rdi
+	mov    rdi,QWORD PTR [rdi+0x8]
+	cmp    esi,DWORD PTR [rip+0x0]        # 
+	jne    
+	mov    esi,DWORD PTR [rax]
+	xor    edx,edx
+	jmp    
+	mov    esi,DWORD PTR [rip+0x0]        # 
+	jmp    

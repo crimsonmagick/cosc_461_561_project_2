@@ -1,0 +1,18 @@
+
+<.text>:
+	mov    rcx,QWORD PTR [rip+0x0]        # 
+	mov    edx,DWORD PTR [rcx]
+	lea    rax,[rip+0x0]        # 
+	test   edx,edx
+	je     
+	add    rcx,0x4
+	cmp    edx,edi
+	je     
+	mov    edx,DWORD PTR [rcx+0x4]
+	add    rcx,0x8
+	test   edx,edx
+	jne    
+	jmp    
+	mov    rax,rcx
+	mov    eax,DWORD PTR [rax]
+	ret

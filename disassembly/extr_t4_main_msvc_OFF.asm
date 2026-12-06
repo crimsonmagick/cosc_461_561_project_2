@@ -1,0 +1,16 @@
+
+<.text$mn>:
+	mov    DWORD PTR [rsp+0x10],edx
+	mov    QWORD PTR [rsp+0x8],rcx
+	sub    rsp,0x18
+	mov    rax,QWORD PTR [rsp+0x20]
+	mov    QWORD PTR [rsp],rax
+	movsxd rax,DWORD PTR [rsp+0x28]
+	mov    rcx,QWORD PTR [rsp]
+	mov    rcx,QWORD PTR [rcx]
+	mov    rax,QWORD PTR [rcx+rax*8]
+	add    rsp,0x18
+	ret
+	add    BYTE PTR [rax],al
+	add    BYTE PTR [rax],al
+	...

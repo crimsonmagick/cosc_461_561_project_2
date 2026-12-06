@@ -1,0 +1,1603 @@
+
+<.text>:
+	add    edi,0xffffff80
+	cmp    edi,0xc
+	ja     
+	lea    rdx,[rip+0x0]        # 
+	movsxd rax,DWORD PTR [rdx+rdi*4]
+	add    rax,rdx
+	jmp    rax
+	cmp    esi,0x2b
+	ja     
+	lea    rdx,[rip+0x0]        # 
+	mov    eax,esi
+	movsxd rax,DWORD PTR [rdx+rax*4]
+	add    rax,rdx
+	jmp    rax
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	cmp    esi,0x139
+	ja     
+	cmp    esi,0x100
+	ja     
+	lea    rax,[rip+0x0]        # 
+	test   esi,esi
+	je     
+	jmp    
+	lea    eax,[rsi-0x101]
+	cmp    eax,0x38
+	ja     
+	lea    rdx,[rip+0x0]        # 
+	movsxd rax,DWORD PTR [rdx+rax*4]
+	add    rax,rdx
+	jmp    rax
+	lea    rax,[rip+0x0]        # 
+	ret
+	cmp    esi,0x239
+	ja     
+	cmp    esi,0x22f
+	jbe    
+	sub    esi,0x231
+	lea    rax,[rip+0x0]        # 
+	cmp    esi,0x8
+	ja     
+	lea    rdx,[rip+0x0]        # 
+	movsxd rax,DWORD PTR [rdx+rsi*4]
+	add    rax,rdx
+	jmp    rax
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    eax,[rsi-0x400]
+	cmp    eax,0x8
+	ja     
+	sub    esi,0x401
+	lea    rax,[rip+0x0]        # 
+	cmp    esi,0x7
+	ja     
+	lea    rdx,[rip+0x0]        # 
+	movsxd rax,DWORD PTR [rdx+rsi*4]
+	add    rax,rdx
+	jmp    rax
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	cmp    esi,0xff
+	ja     
+	lea    rdx,[rip+0x0]        # 
+	mov    eax,esi
+	movsxd rax,DWORD PTR [rdx+rax*4]
+	add    rax,rdx
+	jmp    rax
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	cmp    esi,0xba
+	ja     
+	lea    rdx,[rip+0x0]        # 
+	mov    eax,esi
+	movsxd rax,DWORD PTR [rdx+rax*4]
+	add    rax,rdx
+	jmp    rax
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	cmp    esi,0x32
+	ja     
+	lea    rdx,[rip+0x0]        # 
+	mov    eax,esi
+	movsxd rax,DWORD PTR [rdx+rax*4]
+	add    rax,rdx
+	jmp    rax
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	cmp    esi,0x74
+	ja     
+	lea    rdx,[rip+0x0]        # 
+	mov    eax,esi
+	movsxd rax,DWORD PTR [rdx+rax*4]
+	add    rax,rdx
+	jmp    rax
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	cmp    esi,0xfc
+	ja     
+	lea    rdx,[rip+0x0]        # 
+	mov    eax,esi
+	movsxd rax,DWORD PTR [rdx+rax*4]
+	add    rax,rdx
+	jmp    rax
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	cmp    esi,0x30
+	ja     
+	lea    rdx,[rip+0x0]        # 
+	mov    eax,esi
+	movsxd rax,DWORD PTR [rdx+rax*4]
+	add    rax,rdx
+	jmp    rax
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	cmp    esi,0x1a
+	ja     
+	lea    rdx,[rip+0x0]        # 
+	mov    esi,esi
+	movsxd rax,DWORD PTR [rdx+rsi*4]
+	add    rax,rdx
+	jmp    rax
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	cmp    esi,0x4f
+	ja     
+	lea    rdx,[rip+0x0]        # 
+	mov    esi,esi
+	movsxd rax,DWORD PTR [rdx+rsi*4]
+	add    rax,rdx
+	jmp    rax
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	cmp    esi,0x2a
+	ja     
+	lea    rdx,[rip+0x0]        # 
+	mov    eax,esi
+	movsxd rax,DWORD PTR [rdx+rax*4]
+	add    rax,rdx
+	jmp    rax
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	push   rax
+	mov    ecx,esi
+	lea    rdx,[rip+0x0]        # 
+	mov    esi,0x20
+	lea    rdi,[rip+0x0]        # 
+	call   
+	lea    rax,[rip+0x0]        # 
+	pop    rdx
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	lea    rax,[rip+0x0]        # 
+	ret
+	ret

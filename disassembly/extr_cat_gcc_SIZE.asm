@@ -1,0 +1,246 @@
+
+<.text>:
+	push   r15
+	push   r14
+	mov    r14,rcx
+	push   r13
+	push   r12
+	mov    r12,rsi
+	xor    esi,esi
+	push   rbp
+	mov    rbp,rdx
+	push   rbx
+	sub    rsp,0x98
+	mov    r15,QWORD PTR [rip+0x0]        # 
+	mov    QWORD PTR [rsp+0x18],r8
+	mov    r13,QWORD PTR [rsp+0xe0]
+	mov    QWORD PTR [rsp+0x20],r9
+	mov    QWORD PTR [rsp+0x10],rdi
+	mov    rdi,QWORD PTR [rcx]
+	mov    rbx,QWORD PTR fs:0x28
+	mov    QWORD PTR [rsp+0x88],rbx
+	mov    rbx,QWORD PTR [rsp+0xe8]
+	mov    QWORD PTR [rsp+0x48],rsi
+	mov    QWORD PTR [rsp+0x58],rsi
+	call   
+	mov    edi,eax
+	call   
+	xor    ecx,ecx
+	lea    rdi,[rsp+0x68]
+	mov    rdx,rbp
+	mov    rax,QWORD PTR [rip+0x0]        # 
+	mov    r8,QWORD PTR [rip+0x0]        # 
+	mov    rsi,r12
+	cmp    QWORD PTR [r14],rax
+	mov    r9,rbx
+	setne  cl
+	call   
+	mov    edi,eax
+	call   
+	mov    rax,QWORD PTR [rsp+0x68]
+	cmp    rax,QWORD PTR [rip+0x0]        # 
+	je     
+	cmp    rax,QWORD PTR [rip+0x0]        # 
+	jne    
+	mov    rsi,rbx
+	mov    rdi,rbp
+	call   
+	lea    rdi,[rip+0x0]        # 
+	mov    ebx,eax
+	call   
+	mov    edi,DWORD PTR [rip+0x0]        # 
+	mov    ecx,ebx
+	xor    esi,esi
+	mov    rdx,rax
+	jmp    
+	cmp    rax,QWORD PTR [rip+0x0]        # 
+	je     
+	mov    rsi,rbx
+	mov    rdi,rbp
+	call   
+	lea    rdi,[rip+0x0]        # 
+	mov    ebx,eax
+	call   
+	mov    edi,DWORD PTR [rip+0x0]        # 
+	mov    ecx,ebx
+	xor    esi,esi
+	mov    rdx,rax
+	jmp    
+	mov    rax,QWORD PTR [rip+0x0]        # 
+	cmp    QWORD PTR [r14],rax
+	lea    rdi,[rsp+0x60]
+	je     
+	mov    r8,rbx
+	mov    rcx,r13
+	mov    rdx,rbp
+	mov    rsi,r12
+	call   
+	mov    edi,eax
+	call   
+	cmp    QWORD PTR [rsp+0x60],0x0
+	jne    
+	mov    rsi,rbx
+	mov    rdi,rbp
+	call   
+	lea    rdi,[rip+0x0]        # 
+	mov    ebx,eax
+	call   
+	mov    edi,DWORD PTR [rip+0x0]        # 
+	mov    ecx,ebx
+	xor    esi,esi
+	mov    rdx,rax
+	call   
+	jmp    
+	lea    rdi,[rsp+0x50]
+	mov    r8,rbx
+	mov    rcx,rbx
+	mov    rdx,rbp
+	mov    rsi,r12
+	call   
+	mov    edi,eax
+	call   
+	jmp    
+	mov    rcx,r13
+	mov    rdx,rbx
+	mov    rsi,rbp
+	call   
+	mov    edi,eax
+	call   
+	mov    r8,rbx
+	mov    rcx,rbx
+	mov    rdx,rbp
+	mov    rsi,r12
+	lea    rdi,[rsp+0x50]
+	call   
+	mov    edi,eax
+	call   
+	mov    rcx,rbx
+	mov    r8,rbx
+	mov    rdx,rbp
+	lea    rdi,[rsp+0x80]
+	mov    rsi,r12
+	call   
+	mov    edi,eax
+	call   
+	mov    rax,QWORD PTR [rsp+0x80]
+	mov    rcx,QWORD PTR [rip+0x0]        # 
+	cmp    QWORD PTR [rax],rcx
+	je     
+	mov    r15,QWORD PTR [rip+0x0]        # 
+	mov    esi,DWORD PTR [rip+0x0]        # 
+	mov    rdi,QWORD PTR [rsp+0x50]
+	call   
+	mov    esi,DWORD PTR [rip+0x0]        # 
+	mov    rdi,QWORD PTR [rsp+0x50]
+	mov    r14,rax
+	call   
+	mov    esi,DWORD PTR [rip+0x0]        # 
+	mov    rdi,QWORD PTR [rsp+0x50]
+	mov    QWORD PTR [rsp+0x8],rax
+	call   
+	mov    QWORD PTR [rsp+0x28],rax
+	test   r14,r14
+	je     
+	mov    edx,DWORD PTR [r14]
+	lea    rsi,[rsp+0x58]
+	lea    rdi,[rsp+0x3c]
+	call   
+	cmp    QWORD PTR [rsp+0x8],0x0
+	je     
+	lea    rdx,[rsp+0x70]
+	lea    rdi,[rsp+0x40]
+	push   rcx
+	mov    r9,rbx
+	push   rbx
+	mov    rcx,r12
+	mov    r8,rbp
+	lea    rsi,[rsp+0x54]
+	call   
+	mov    edi,eax
+	call   
+	mov    r8,r12
+	mov    r9,rbp
+	xor    ecx,ecx
+	lea    rdx,[rsp+0x88]
+	lea    rsi,[rsp+0x90]
+	push   rbx
+	xor    edi,edi
+	push   rbx
+	call   
+	add    rsp,0x20
+	mov    edi,eax
+	call   
+	mov    rsi,QWORD PTR [rsp+0x80]
+	mov    rdi,QWORD PTR [rsp+0x78]
+	mov    rdx,rbx
+	call   
+	mov    edx,DWORD PTR [rsp+0x40]
+	mov    r12,rax
+	test   r15,r15
+	je     
+	lea    rsi,[rip+0x0]        # 
+	mov    rdi,rbx
+	call   
+	lea    rdi,[rip+0x0]        # 
+	mov    r15,rax
+	call   
+	mov    QWORD PTR [rsp+0x70],rax
+	cmp    QWORD PTR [rsp+0x28],0x0
+	jne    
+	lea    rdi,[rsp+0x44]
+	mov    rdx,rbx
+	mov    rsi,rbp
+	call   
+	mov    edi,eax
+	call   
+	jmp    
+	lea    rsi,[rip+0x0]        # 
+	mov    rdi,rbx
+	call   
+	mov    r15,rax
+	lea    rdi,[rsp+0x48]
+	push   rbx
+	mov    rdx,r15
+	mov    rcx,r12
+	push   QWORD PTR [rsp+0x78]
+	mov    rax,QWORD PTR [rsp+0x18]
+	mov    r9d,DWORD PTR [rsp+0x54]
+	mov    r8,QWORD PTR [rsp+0x88]
+	mov    esi,DWORD PTR [rax]
+	call   
+	mov    edi,eax
+	call   
+	pop    rax
+	pop    rdx
+	mov    rsi,QWORD PTR [rsp+0x58]
+	mov    rcx,QWORD PTR [rsp+0x48]
+	test   rsi,rsi
+	jne    
+	test   rcx,rcx
+	je     
+	mov    rdx,QWORD PTR [rip+0x0]        # 
+	test   r14,r14
+	je     
+	cmp    QWORD PTR [rsp+0x20],0x0
+	cmovne rsi,QWORD PTR [rip+0x0]        # 
+	mov    r8,QWORD PTR [rsp+0x18]
+	mov    rdi,QWORD PTR [rsp+0x60]
+	mov    r9,r13
+	call   
+	mov    QWORD PTR [rsp+0x60],rax
+	mov    rax,QWORD PTR [rsp+0x60]
+	mov    rcx,QWORD PTR [rsp+0x10]
+	mov    QWORD PTR [rcx],rax
+	mov    rax,QWORD PTR [rip+0x0]        # 
+	mov    rdx,QWORD PTR [rsp+0x88]
+	sub    rdx,QWORD PTR fs:0x28
+	je     
+	call   
+	add    rsp,0x98
+	pop    rbx
+	pop    rbp
+	pop    r12
+	pop    r13
+	pop    r14
+	pop    r15
+	ret
