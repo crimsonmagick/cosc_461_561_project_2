@@ -11,8 +11,6 @@ import torch.nn.functional as F
 from transformers import AutoTokenizer
 
 
-
-
 def contrastive_loss(z1, z2, temperature=0.07):
     z1 = F.normalize(z1, dim=-1)
     z2 = F.normalize(z2, dim=-1)
@@ -25,6 +23,7 @@ def contrastive_loss(z1, z2, temperature=0.07):
     loss_b = F.cross_entropy(logits.T, labels)
 
     return (loss_a + loss_b) / 2
+
 
 class ContrastiveDataset(Dataset):
     def __init__(self, dataset):
@@ -71,7 +70,6 @@ def collate_fn(batch, *, tokenizer):
 
 
 def contrastive_train():
-
     model_name = "Qwen/Qwen3-Embedding-0.6B"
     original_dataset = load_dataset(
         "supermangoman/c-assembly-prototype"
@@ -135,15 +133,16 @@ def contrastive_train():
     print(f"Trainable: {trainable_params:,}/{total_params:,}")
     print(f"Percentage: {trainable_params / total_params:.4%}")
 
-    # model.gradient_checkpointing_enable(
-    #     gradient_checkpointing_kwargs={
-    #         "use_reentrant": False
-    #     }
-    # )
+    model.gradient_checkpointing_enable(
+        gradient_checkpointing_kwargs={
+            "use_reentrant": False
+        }
+    )
 
-    for epoch in range(3):
+    for epoch in range(20):
         model.train()
-
+        running_loss = 0.0
+        avg_loss = 0.0
 
         for i, (anchors, positives) in enumerate(loader):
             optimizer.zero_grad(set_to_none=True)
@@ -156,8 +155,25 @@ def contrastive_train():
             loss.backward()
             optimizer.step()
 
-            print(f"epoch={epoch}, batch={i}, loss={loss.item():.4f}")
+            batch_loss = loss.item()
+            running_loss += batch_loss
+            avg_loss = running_loss / (i + 1)
 
+            print(
+                f"epoch={epoch}, "
+                f"batch={i + 1}/{len(loader)}, "
+                f"loss={batch_loss:.4f}, "
+                f"avg_loss={avg_loss:.4f}"
+            )
+
+        print(f"Epoch {epoch} complete: avg_loss={avg_loss:.4f}")
+
+        if (epoch + 1) % 3 == 0:
+            model.save_pretrained(
+                f"./checkpoints/epoch-{epoch + 1}"
+            )
+
+        model.save_pretrained("./models/qwen3-embedding-assembly")
 
 
 if __name__ == "__main__":
