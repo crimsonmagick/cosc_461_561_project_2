@@ -135,11 +135,11 @@ def contrastive_train():
     print(f"Trainable: {trainable_params:,}/{total_params:,}")
     print(f"Percentage: {trainable_params / total_params:.4%}")
 
-    model.gradient_checkpointing_enable(
-        gradient_checkpointing_kwargs={
-            "use_reentrant": False
-        }
-    )
+    # model.gradient_checkpointing_enable(
+    #     gradient_checkpointing_kwargs={
+    #         "use_reentrant": False
+    #     }
+    # )
 
     for epoch in range(3):
         model.train()
