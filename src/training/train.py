@@ -151,11 +151,11 @@ def contrastive_train():
     print("Memory efficient SDPA:", torch.backends.cuda.mem_efficient_sdp_enabled())
     print("Math SDPA:", torch.backends.cuda.math_sdp_enabled())
 
-    model.gradient_checkpointing_enable(
-        gradient_checkpointing_kwargs={
-            "use_reentrant": False
-        }
-    )
+    # model.gradient_checkpointing_enable(
+    #     gradient_checkpointing_kwargs={
+    #         "use_reentrant": False
+    #     }
+    # )
 
     for epoch in range(20):
         model.train()
