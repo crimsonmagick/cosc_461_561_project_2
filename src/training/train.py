@@ -170,6 +170,7 @@ def contrastive_train():
     print(inspect.signature(model.gradient_checkpointing_enable))
     print(inspect.signature(model[0].auto_model.gradient_checkpointing_enable))
     print(inspect.signature(model[0].auto_model.activation_checkpointing_enable))
+    torch.cuda.reset_peak_memory_stats()
 
     for epoch in range(20):
         model.train()
@@ -197,6 +198,8 @@ def contrastive_train():
                 f"loss={batch_loss:.4f}, "
                 f"avg_loss={avg_loss:.4f}"
             )
+            print(f"Peak allocated: {torch.cuda.max_memory_allocated() / 2 ** 30:.2f} GiB")
+            print(f"Peak reserved: {torch.cuda.max_memory_reserved() / 2 ** 30:.2f} GiB")
 
         print(f"Epoch {epoch} complete: avg_loss={avg_loss:.4f}")
 
