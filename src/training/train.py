@@ -1,12 +1,10 @@
+import inspect
 import os
 import random
 from collections import defaultdict
 from datetime import datetime, timezone
 from functools import partial
 from pathlib import Path
-from torch.utils.checkpoint import (
-    create_selective_checkpoint_contexts, CheckpointPolicy
-)
 
 from datasets import load_dataset
 from peft import LoraConfig, TaskType
@@ -14,6 +12,7 @@ from sentence_transformers import SentenceTransformer
 from torch.utils.data import Dataset, DataLoader
 import torch
 import torch.nn.functional as F
+from transformers import AutoTokenizer
 
 
 def contrastive_loss(z1, z2, temperature=0.07):
@@ -153,41 +152,17 @@ def contrastive_train():
     print("Memory efficient SDPA:", torch.backends.cuda.mem_efficient_sdp_enabled())
     print("Math SDPA:", torch.backends.cuda.math_sdp_enabled())
 
-    # def policy_fn(ctx, op, *args, **kwargs):
-    #     if op == torch.ops.aten.mm.default:
-    #         return CheckpointPolicy.MUST_SAVE
-    #
-    #     return CheckpointPolicy.PREFER_RECOMPUTE
-    #
-
-    def policy_fn(ctx, op, *args, **kwargs):
-        if op == torch.ops.aten.mm.default:
-            a, b = args[:2]
-
-            m, k = a.shape
-            _, n = b.shape
-
-            flops = 2 * m * k * n
-            output_bytes = m * n * a.element_size()
-
-            compute_to_storage = flops / output_bytes
-
-            if compute_to_storage > 1024:
-                return CheckpointPolicy.MUST_SAVE
-
-        return CheckpointPolicy.PREFER_RECOMPUTE
-
-    context_fn = partial(
-        create_selective_checkpoint_contexts,
-        policy_fn
+    model[0].auto_model.activation_checkpointing_enable(
+        activation_checkpointing_kwargs={
+            "use_reentrant": False
+        },
+        every_n_layers=1,
+        offload=True
     )
 
-    model.gradient_checkpointing_enable(
-        gradient_checkpointing_kwargs={
-            "use_reentrant": False,
-            "context_fn": context_fn
-        }
-    )
+    print(inspect.signature(model.gradient_checkpointing_enable))
+    print(inspect.signature(model[0].auto_model.gradient_checkpointing_enable))
+    print(inspect.signature(model[0].auto_model.activation_checkpointing_enable))
 
     for epoch in range(20):
         model.train()
