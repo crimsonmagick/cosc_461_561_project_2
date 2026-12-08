@@ -4,6 +4,9 @@ from collections import defaultdict
 from datetime import datetime, timezone
 from functools import partial
 from pathlib import Path
+from torch.utils.checkpoint import (
+    create_selective_checkpoint_contexts, CheckpointPolicy
+)
 
 from datasets import load_dataset
 from peft import LoraConfig, TaskType
@@ -11,8 +14,6 @@ from sentence_transformers import SentenceTransformer
 from torch.utils.data import Dataset, DataLoader
 import torch
 import torch.nn.functional as F
-from transformers import AutoTokenizer
-
 
 def contrastive_loss(z1, z2, temperature=0.07):
     z1 = F.normalize(z1, dim=-1)
@@ -151,11 +152,25 @@ def contrastive_train():
     print("Memory efficient SDPA:", torch.backends.cuda.mem_efficient_sdp_enabled())
     print("Math SDPA:", torch.backends.cuda.math_sdp_enabled())
 
-    # model.gradient_checkpointing_enable(
-    #     gradient_checkpointing_kwargs={
-    #         "use_reentrant": False
-    #     }
-    # )
+
+    def policy_fn(ctx, op, *args, **kwargs):
+        if op == torch.ops.aten.mm.default:
+            return CheckpointPolicy.MUST_SAVE
+
+        return CheckpointPolicy.PREFER_RECOMPUTE
+
+
+    context_fn = partial(
+        create_selective_checkpoint_contexts,
+        policy_fn
+    )
+
+    model.gradient_checkpointing_enable(
+        gradient_checkpointing_kwargs={
+            "use_reentrant": False,
+            "context_fn": context_fn
+        }
+    )
 
     for epoch in range(20):
         model.train()
