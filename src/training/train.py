@@ -141,6 +141,16 @@ def contrastive_train():
     print(f"Trainable: {trainable_params:,}/{total_params:,}")
     print(f"Percentage: {trainable_params / total_params:.4%}")
 
+    print("PyTorch:", torch.__version__)
+    print("CUDA:", torch.version.cuda)
+    print("GPU:", torch.cuda.get_device_name())
+    print("Compute capability:", torch.cuda.get_device_capability())
+    print("BF16 supported:", torch.cuda.is_bf16_supported())
+
+    print("Flash SDPA:", torch.backends.cuda.flash_sdp_enabled())
+    print("Memory efficient SDPA:", torch.backends.cuda.mem_efficient_sdp_enabled())
+    print("Math SDPA:", torch.backends.cuda.math_sdp_enabled())
+
     model.gradient_checkpointing_enable(
         gradient_checkpointing_kwargs={
             "use_reentrant": False
