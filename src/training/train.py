@@ -193,5 +193,6 @@ def contrastive_train():
 
             model.save_pretrained("./models/qwen3-embedding-assembly")
 
-            if __name__ == "__main__":
-                contrastive_train()
+
+if __name__ == "__main__":
+    contrastive_train()
