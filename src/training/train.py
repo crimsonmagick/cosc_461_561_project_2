@@ -156,7 +156,7 @@ def contrastive_train():
         activation_checkpointing_kwargs={
             "use_reentrant": False
         },
-        every_n_layers=28,
+        every_n_layers=1,
         offload=False
     )
 
