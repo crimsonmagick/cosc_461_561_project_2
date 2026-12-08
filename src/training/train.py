@@ -156,8 +156,8 @@ def contrastive_train():
         activation_checkpointing_kwargs={
             "use_reentrant": False
         },
-        every_n_layers=1,
-        offload=True
+        every_n_layers=28,
+        offload=False
     )
 
     print(inspect.signature(model.gradient_checkpointing_enable))
