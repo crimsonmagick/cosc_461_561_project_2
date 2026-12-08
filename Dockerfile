@@ -36,3 +36,4 @@ COPY ./.git ./.git
 COPY ./.gitignore ./.gitignore
 ENV VIRTUAL_ENV=/workspace/.venv
 ENV PATH="$VIRTUAL_ENV/bin:$PATH"
+ENV PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
