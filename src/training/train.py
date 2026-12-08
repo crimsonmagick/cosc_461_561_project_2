@@ -1,7 +1,7 @@
 import inspect
 import os
 import random
-from collections import defaultdict
+from collections import defaultdict, Counter
 from datetime import datetime, timezone
 from functools import partial
 from pathlib import Path
@@ -170,6 +170,19 @@ def contrastive_train():
     print(inspect.signature(model.gradient_checkpointing_enable))
     print(inspect.signature(model[0].auto_model.gradient_checkpointing_enable))
     print(inspect.signature(model[0].auto_model.activation_checkpointing_enable))
+
+    print("Frozen parameters:")
+    print(Counter(
+        p.dtype for p in model.parameters()
+        if not p.requires_grad
+    ))
+
+    print("Trainable parameters:")
+    print(Counter(
+        p.dtype for p in model.parameters()
+        if p.requires_grad
+    ))
+
     torch.cuda.reset_peak_memory_stats()
 
     for epoch in range(20):
