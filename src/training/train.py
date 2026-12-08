@@ -15,6 +15,7 @@ from torch.utils.data import Dataset, DataLoader
 import torch
 import torch.nn.functional as F
 
+
 def contrastive_loss(z1, z2, temperature=0.07):
     z1 = F.normalize(z1, dim=-1)
     z2 = F.normalize(z2, dim=-1)
@@ -152,13 +153,29 @@ def contrastive_train():
     print("Memory efficient SDPA:", torch.backends.cuda.mem_efficient_sdp_enabled())
     print("Math SDPA:", torch.backends.cuda.math_sdp_enabled())
 
+    # def policy_fn(ctx, op, *args, **kwargs):
+    #     if op == torch.ops.aten.mm.default:
+    #         return CheckpointPolicy.MUST_SAVE
+    #
+    #     return CheckpointPolicy.PREFER_RECOMPUTE
+    #
 
     def policy_fn(ctx, op, *args, **kwargs):
         if op == torch.ops.aten.mm.default:
-            return CheckpointPolicy.MUST_SAVE
+            a, b = args[:2]
+
+            m, k = a.shape
+            _, n = b.shape
+
+            flops = 2 * m * k * n
+            output_bytes = m * n * a.element_size()
+
+            compute_to_storage = flops / output_bytes
+
+            if compute_to_storage > 1024:
+                return CheckpointPolicy.MUST_SAVE
 
         return CheckpointPolicy.PREFER_RECOMPUTE
-
 
     context_fn = partial(
         create_selective_checkpoint_contexts,
