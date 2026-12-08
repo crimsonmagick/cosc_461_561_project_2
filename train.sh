@@ -22,5 +22,5 @@ else
         -v "$(pwd)/out:/workspace/out" \
         --gpus all \
         "$IMAGE" \
-        python -m src.runner.main
+        python -m src.training.train
 fi

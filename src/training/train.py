@@ -1,6 +1,9 @@
+import os
 import random
 from collections import defaultdict
+from datetime import datetime, timezone
 from functools import partial
+from pathlib import Path
 
 from datasets import load_dataset
 from peft import LoraConfig, TaskType
@@ -70,6 +73,11 @@ def collate_fn(batch, *, tokenizer):
 
 
 def contrastive_train():
+    timestamp = datetime.now(timezone.utc).isoformat().replace(":", "-")
+    out_dir = os.path.abspath('out')
+    checkpoint_dir = Path(out_dir, 'checkpoints')
+    os.makedirs(checkpoint_dir, exist_ok=True)
+
     model_name = "Qwen/Qwen3-Embedding-0.6B"
     original_dataset = load_dataset(
         "supermangoman/c-assembly-prototype"
@@ -170,11 +178,10 @@ def contrastive_train():
 
         if (epoch + 1) % 3 == 0:
             model.save_pretrained(
-                f"./checkpoints/epoch-{epoch + 1}"
+                str(Path(checkpoint_dir, f"{timestamp}-epoch-{epoch + 1})"))
             )
 
-        model.save_pretrained("./models/qwen3-embedding-assembly")
+            model.save_pretrained("./models/qwen3-embedding-assembly")
 
-
-if __name__ == "__main__":
-    contrastive_train()
+            if __name__ == "__main__":
+                contrastive_train()

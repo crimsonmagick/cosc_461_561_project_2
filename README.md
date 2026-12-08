@@ -25,7 +25,7 @@ A Dockerfile and management scripts are provided to facilitate setting up and ru
   - Python code running the experiment and loading the models can be found under `src/runner`
     - Main entrance point can be found in `src/runner/main.py`
 - Configuration can be found under `config/config.yml`. Models under test and the forward-pass batch-size can be configured there.
-- `build_image.sh`, `run_container.sh`, and `remove_container.sh` are provided as management scripts for the Dockerfile build process and the container life cycle.
+- `build_image.sh`, `evaluate.sh`, and `remove_container.sh` are provided as management scripts for the Dockerfile build process and the container life cycle.
 
 ## Running the Project
 
