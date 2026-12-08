@@ -162,7 +162,7 @@ def contrastive_train():
 
     layers = model[0].auto_model.layers
 
-    for i in [26]:
+    for i in [27]:
         layers[i].gradient_checkpointing = False
 
     print("layers=" + str(sum(layer.gradient_checkpointing for layer in layers)))
