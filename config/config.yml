@@ -1,7 +1,18 @@
 batch_size: 4
+# Truncation applied to every model, matching training (src/training/train.py).
+max_seq_length: 2048
 models:
   - "mchochlov/codebert-base-cd-ft"
   - "bigcode/starcoder2-7b"
   - "Qwen/Qwen3-Embedding-0.6B"
   - "Qwen/Qwen3-Embedding-4B"
   - "Qwen/Qwen3-Embedding-8B"
+# LoRA-finetuned models written by src/training/train.py. Missing ones are skipped.
+# To evaluate a specific epoch, point at out/checkpoints/<timestamp>-r<rank>-epoch-<n>.
+finetuned_models:
+  - "out/models/qwen3-embedding-assembly-r8"
+  - "out/models/qwen3-embedding-assembly-r32"
+# Held-out test functions: never seen in training, under any compiler or optimization level.
+test_split:
+  dataset: "supermangoman/c-assembly-prototype"
+  split: "test"
