@@ -73,8 +73,13 @@ def collate_fn(batch, *, tokenizer):
     return prepare(anchors), prepare(positives)
 
 
+NUM_EPOCHS = 20
+
+
 def contrastive_train():
     timestamp = datetime.now(timezone.utc).isoformat().replace(":", "-")
+    # Everything is written under out/, which is mounted from the host, so
+    # checkpoints and the final model survive the container being removed.
     out_dir = os.path.abspath('out')
     checkpoint_dir = Path(out_dir, 'checkpoints')
     os.makedirs(checkpoint_dir, exist_ok=True)
@@ -120,6 +125,8 @@ def contrastive_train():
     )
 
     model.add_adapter(config)
+    rank = config.r
+    final_model_dir = Path(out_dir, 'models', f'qwen3-embedding-assembly-r{rank}')
     model.train()
 
     optimizer = torch.optim.AdamW(
@@ -185,7 +192,7 @@ def contrastive_train():
 
     torch.cuda.reset_peak_memory_stats()
 
-    for epoch in range(20):
+    for epoch in range(NUM_EPOCHS):
         model.train()
         running_loss = 0.0
         avg_loss = 0.0
@@ -216,12 +223,14 @@ def contrastive_train():
 
         print(f"Epoch {epoch} complete: avg_loss={avg_loss:.4f}")
 
-        if (epoch + 1) % 3 == 0:
-            model.save_pretrained(
-                str(Path(checkpoint_dir, f"{timestamp}-epoch-{epoch + 1})"))
-            )
+        # LoRA adapters are small, so save after every epoch: any epoch
+        # (e.g. epoch 19) can then be evaluated.
+        model.save_pretrained(
+            str(Path(checkpoint_dir, f"{timestamp}-r{rank}-epoch-{epoch + 1}"))
+        )
 
-            model.save_pretrained("./models/qwen3-embedding-assembly")
+    model.save_pretrained(str(final_model_dir))
+    print(f"Final model saved to {final_model_dir}")
 
 
 if __name__ == "__main__":
