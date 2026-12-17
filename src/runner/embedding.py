@@ -8,13 +8,7 @@ from sentence_transformers.sentence_transformer import modules
 logger = logging.getLogger(__name__)
 logger.setLevel(logging.INFO)
 
-
-def load_model(model_name: str):
-    """Load a Hugging Face model name or a local directory.
-
-    Local directories saved by src/training/train.py contain a LoRA adapter;
-    SentenceTransformer loads the base model and applies the adapter.
-    """
+def _get_model(model_name: str):
     if "starcoder" in model_name:
         embedding_model = modules.Transformer(
             model_name,
@@ -32,15 +26,12 @@ def load_model(model_name: str):
                                    model_kwargs={"torch_dtype": torch.bfloat16})
     return SentenceTransformer(model_name, device="cuda", model_kwargs={"torch_dtype": torch.bfloat16})
 
-
-def generate_embeddings(model, model_name, texts, *, batch_size):
-    logger.info(f"BEGIN Generating embeddings for {model_name}, count={len(texts)}")
-    embeddings = model.encode(texts, batch_size=batch_size)
+def generate_embeddings(model_name, disassemblies, *, batch_size):
+    logger.info(f"BEGIN Generating embeddings for {model_name}")
+    model = _get_model(model_name)
+    embeddings = model.encode(disassemblies, batch_size=batch_size)
     logger.info(f"END Generating embeddings for {model_name}")
-    return embeddings
-
-
-def unload_model(model):
     del model
     gc.collect()
     torch.cuda.empty_cache()
+    return embeddings
