@@ -7,7 +7,7 @@ import yaml
 
 from src.runner.disassembly import disassemble
 from src.runner.embedding import generate_embeddings
-from src.runner.heatmap import generate_heatmaps
+from src.runner.heatmap import generate_heatmaps, calculate_recall
 from src.runner.compiler import GnuCompilerCollection, OptimizationLevel, Msvc, Clang
 
 logging.basicConfig(level=logging.ERROR)
@@ -69,6 +69,9 @@ def run_experiment():
         embeddings = generate_embeddings(model_name, disassemblies, batch_size=batch_size)
         group_size = len(compilers) * len(optimization_levels)
         generate_heatmaps(embeddings, model_name=model_name, function_names=function_names, group_size=group_size, out_dir=heatmap_dir)
+        recalls = calculate_recall(embeddings, group_size)
+        for k, recall in recalls.items():
+            logger.info(f"model_name={model_name}, recall@{k}={recall:.4f}")
 
 
 if __name__ == "__main__":

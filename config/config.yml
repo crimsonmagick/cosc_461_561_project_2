@@ -3,5 +3,8 @@ models:
   - "mchochlov/codebert-base-cd-ft"
   - "bigcode/starcoder2-7b"
   - "Qwen/Qwen3-Embedding-0.6B"
+  - "./Qwen3-Embedding-0.6B-assembly-lora-8"
+  - "./Qwen3-Embedding-0.6B-assembly-lora-16"
+  - "./Qwen3-Embedding-0.6B-assembly-lora-32"
   - "Qwen/Qwen3-Embedding-4B"
   - "Qwen/Qwen3-Embedding-8B"

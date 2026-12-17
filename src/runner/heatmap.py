@@ -1,6 +1,7 @@
 from pathlib import Path
 
 import matplotlib.pyplot as plt
+import numpy as np
 import seaborn as sns
 from sklearn.metrics.pairwise import cosine_similarity
 
@@ -33,3 +34,18 @@ def generate_heatmaps(embeddings, *, model_name, function_names, group_size, out
     plt.title(f"{model_name} (embedding_dim={embedding_dim})")
     plt.tight_layout()
     plt.savefig(Path(out_dir, f"{model_name.replace('/', '_')}_heatmap.png"))
+
+
+def calculate_recall(embeddings, group_size, ks=(1, 5, 10)):
+    similarities = cosine_similarity(embeddings)
+    np.fill_diagonal(similarities, -np.inf)
+
+    ranked = np.argsort(-similarities, axis=1)
+    labels = np.arange(len(embeddings)) // group_size
+
+    relevant = labels[ranked] == labels[:, None]
+
+    return {
+        k: relevant[:, :k].sum(axis=1).mean() / (group_size - 1)
+        for k in ks
+    }
