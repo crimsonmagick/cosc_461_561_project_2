@@ -113,3 +113,6 @@ If you run out of memory, try reducing batch size to 1 in `config/config.yml`, r
 
 ## Removing the Container
 Run `./remove_container.sh` or manually run `docker rm as-emb`.
+
+## Report PDF
+Included in the root repository directory under the file name `cosc_461_561_project.pdf`.
